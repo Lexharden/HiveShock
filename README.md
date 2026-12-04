@@ -20,6 +20,10 @@ Si ya tienes HiveShock, la app avisa sola cuando hay una versión nueva.
 
 Comprueba la integridad de cada archivo con `SHA256SUMS.txt`, que acompaña a cada versión.
 
+## Perfiles de juego
+
+La carpeta [`profiles/`](profiles) tiene los efectos de cada juego compatible (`effects.json`) y sus nombres (`profile.json`), tal como los trae la última versión de HiveShock. Se actualiza sola con cada versión.
+
 ## Más información
 
 Web, guías y juegos compatibles: **https://hiveshock.yafel.dev**
