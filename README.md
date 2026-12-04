@@ -26,7 +26,9 @@ La carpeta [`profiles/`](profiles) tiene los efectos de cada juego compatible (`
 
 ## Más información
 
-Web, guías y juegos compatibles: **https://hiveshock.yafel.dev**
+Web, guías y juegos compatibles: **https://hive.yafel.dev/hiveshock/**
+
+Si HiveShock te sirve, puedes apoyarlo en **https://hive.yafel.dev/apoyar/** (Ko-fi, PayPal o SPEI).
 
 ---
 
