@@ -44,4 +44,4 @@ Si HiveShock te sirve, puedes apoyarlo en **https://hive.yafel.dev/apoyar/** (Ko
 
 ---
 
-© Yafel. La app HiveShock se distribuye gratis para uso personal. No está permitido redistribuirla, venderla ni modificarla. El contenido de la carpeta [`sdk/`](sdk) tiene su propia licencia ([MIT](sdk/LICENSE)).
+© 2026 Yafel. HiveShock es gratis, también en directos con los que ganas dinero, si muestras el crédito «HiveShock by Yafel». No está permitido venderla, modificarla ni volver a publicar sus archivos. Condiciones completas: [licencia](https://hive.yafel.dev/legal/) · [cómo mostrar el crédito](https://hive.yafel.dev/guia/credito/). El contenido de la carpeta [`sdk/`](sdk) tiene su propia licencia ([MIT](sdk/LICENSE)).
